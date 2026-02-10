@@ -1,0 +1,319 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.cont {
+  display: grid;
+
+  width: 616px;
+
+
+  grid-template-columns: repeat(10, 1fr);
+  margin: 0px 0 0px 0;
+  background-color: lightgreen;
+}
+
+.cont div {
+  width: 60px;
+  height: 60px;
+  border: 0.2px solid black;
+
+}
+
+
+#l1 {
+  transform: scaleX(0.7) scaleY(0.7) rotate(215deg);
+
+  left: 50vmin;
+  top: 370px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#l2 {
+  transform: scaleX(0.65) scaleY(0.65) rotate(329deg);
+
+  left: 88vmin;
+  top: 65px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#l3 {
+  transform: scaleX(0.65) scaleY(0.65) rotate(250deg);
+
+  left: 79vmin;
+  top: 435px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#l4 {
+  transform: scaleX(0.6) scaleY(0.6) rotate(225deg);
+
+  left: 109vmin;
+  top: 405px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#l5 {
+  transform: scaleX(0.55) scaleY(0.55) rotate(205deg);
+
+  left: 47vmin;
+  top: 280px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#l6 {
+  transform: scaleX(0.7) scaleY(0.7) rotate(305deg);
+
+  left: 105vmin;
+  top: 150px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#l7 {
+  transform: scaleX(0.5) scaleY(0.5) rotate(332deg);
+
+  left: 115vmin;
+  top: -25px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#l8 {
+  transform: scaleX(0.5) scaleY(0.5) rotate(390deg);
+
+  left: 47vmin;
+  top: -25px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#s1 {
+  transform: scaleX(1) scaleY(1) rotate(20deg);
+
+  left: 125vmin;
+  top: 470px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#s2 {
+  transform: scaleX(0.8) scaleY(0.8) rotate(390deg);
+
+  left: 87vmin;
+  top: 450px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#s3 {
+  transform: scaleX(0.7) scaleY(0.7) rotate(310deg);
+
+  left: 95vmin;
+  top: 380px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#s4 {
+  transform: scaleX(0.7) scaleY(0.7) rotate(28deg);
+
+  left: 52vmin;
+  top: 230px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#s5 {
+  transform: scaleX(0.86) scaleY(0.86) rotate(-3deg);
+
+  left: 84vmin;
+  top: 90px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#s6 {
+  transform: scaleX(0.85) scaleY(0.89) rotate(-79deg);
+
+  left: 82vmin;
+  top: 130px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+#s7 {
+  transform: scaleX(0.7) scaleY(0.7) rotate(310deg);
+
+  left: 68vmin;
+  top: 60px;
+  position: absolute;
+  float: left;
+
+  opacity: 0.6;
+}
+
+
+
+
+
+#p1,
+#p2 {
+  width: 50px;
+  height: 50px;
+  border-radius: 100px;
+  background-color: rgb(236, 82, 82);
+
+  position: relative;
+  border: 3px solid black;
+  opacity: 0.5;
+
+  /* position: absolute; */
+}
+
+#p1 {
+  position: relative;
+  top: -15px;
+  transition: all linear 0.5s;
+  /* top: 0; */
+  left: -62px;
+  z-index: 2;
+}
+
+#p2 {
+  z-index: 2;
+  position: relative;
+  top: -70px;
+  left: -62px;
+  transition: all linear 0.5s;
+  background-color: rgb(243, 181, 46);
+}
+
+
+
+#dice {
+  width: 80px;
+  height: 80px;
+  background-color: white;
+  border: 2px solid #333;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+  font-weight: bold;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  top: 100px;
+  left: 100px;
+  z-index: 100;
+}
+
+#rollDiceButton {
+  width: 120px;
+  height: 50px;
+  margin: 5px;
+  position: fixed;
+  top: 200px;
+  left: 80px;
+  background-color: #ff4757;
+  color: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.2);
+  transition: all 0.1s ease;
+  z-index: 100;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#rollDiceButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.2);
+  background-color: #ff6b81;
+}
+
+#rollDiceButton:active {
+  transform: translateY(2px);
+  box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/*@media (max-width: 1250px) {
+  
+  /*#diceCont {
+    display: flex;
+    place-items: none;
+    top: 92vh;
+    left: 36vw;
+    border: 2px solid red;
+  }
+  #diceBtn {
+    width: 200px;
+    margin-left: 20px;
+  }*/
+
+
+/*@media (max-width: 1250px) {
+  
+  #diceCont {
+    display: flex;
+    place-items: none;
+    top: 99vh;
+    left: 10vw;
+    /* border: 2px solid red; */
+
+
+/*#diceBtn {
+    width: 200px;
+    margin-left: 20px;
+  }
+}
+
+
+
+*/
